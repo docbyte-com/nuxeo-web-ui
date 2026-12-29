@@ -1,12 +1,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <parent>
-    <groupId>cloud.docbyte.nuxeo</groupId>
+    <groupId>com.docbyte.nuxeo</groupId>
     <artifactId>nuxeo-parent</artifactId>
     <version>2025.09.11-7</version>
   </parent>
 
-  <groupId>cloud.docbyte.nuxeo.web.ui</groupId>
+  <groupId>com.docbyte.nuxeo.web.ui</groupId>
   <artifactId>nuxeo-web-ui-parent</artifactId>
   <packaging>pom</packaging>
   <name>Nuxeo Web UI - Parent</name>
@@ -50,23 +50,23 @@
   <dependencyManagement>
     <dependencies>
       <dependency>
-        <groupId>cloud.docbyte.nuxeo.web.ui</groupId>
+        <groupId>com.docbyte.nuxeo.web.ui</groupId>
         <artifactId>nuxeo-web-ui</artifactId>
         <version>${project.version}</version>
       </dependency>
       <dependency>
-        <groupId>cloud.docbyte.nuxeo.web.ui</groupId>
+        <groupId>com.docbyte.nuxeo.web.ui</groupId>
         <artifactId>nuxeo-web-ui-itests</artifactId>
         <version>${project.version}</version>
       </dependency>
       <dependency>
-        <groupId>cloud.docbyte.nuxeo.web.ui</groupId>
+        <groupId>com.docbyte.nuxeo.web.ui</groupId>
         <artifactId>nuxeo-web-ui-marketplace</artifactId>
         <version>${project.version}</version>
         <type>zip</type>
       </dependency>
       <dependency>
-        <groupId>cloud.docbyte.nuxeo.web.ui</groupId>
+        <groupId>com.docbyte.nuxeo.web.ui</groupId>
         <artifactId>nuxeo-web-ui-marketplace-itests</artifactId>
         <version>${project.version}</version>
         <type>zip</type>

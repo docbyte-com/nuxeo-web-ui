@@ -1,25 +1,25 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <parent>
-    <groupId>cloud.docbyte.nuxeo.web.ui</groupId>
+    <groupId>com.docbyte.nuxeo.web.ui</groupId>
     <artifactId>nuxeo-web-ui-parent</artifactId>
     <version>2025.7.0-SNAPSHOT</version>
     <relativePath>../../../pom.xml</relativePath>
   </parent>
 
-  <groupId>cloud.docbyte.nuxeo.web.ui</groupId>
+  <groupId>com.docbyte.nuxeo.web.ui</groupId>
   <artifactId>nuxeo-web-ui</artifactId>
   <name>Nuxeo Web UI - Web Application</name>
   <description>Nuxeo Web UI - Web application</description>
 
   <dependencies>
     <dependency>
-      <groupId>cloud.docbyte.nuxeo.ecm.core</groupId>
+      <groupId>com.docbyte.nuxeo.ecm.core</groupId>
       <artifactId>nuxeo-core-api</artifactId>
       <version>${nuxeo.platform.version}</version>
     </dependency>
     <dependency>
-      <groupId>cloud.docbyte.nuxeo.ecm.platform</groupId>
+      <groupId>com.docbyte.nuxeo.ecm.platform</groupId>
       <artifactId>nuxeo-platform-url</artifactId>
       <version>${nuxeo.platform.version}</version>
     </dependency>
@@ -30,7 +30,7 @@
       <scope>test</scope>
     </dependency>
     <dependency>
-      <groupId>cloud.docbyte.nuxeo.runtime</groupId>
+      <groupId>com.docbyte.nuxeo.runtime</groupId>
       <artifactId>nuxeo-runtime-test</artifactId>
       <version>${nuxeo.platform.version}</version>
       <scope>test</scope>

@@ -17,11 +17,11 @@
 
   <target name="prepare-environment" depends="_init,prepare-db,prepare-tomcat">
     <copy todir="${out.dir}">
-      <artifact:file key="cloud.docbyte.nuxeo.web.ui:nuxeo-web-ui-marketplace::zip" />
-      <artifact:file key="cloud.docbyte.nuxeo.web.ui:nuxeo-web-ui-marketplace-itests::zip" />
-      <artifact:file key="cloud.docbyte.nuxeo.packages:nuxeo-csv-package::zip" />
-      <artifact:file key="cloud.docbyte.nuxeo.packages:nuxeo-search-client-opensearch1-package::zip" />
-      <artifact:file key="cloud.docbyte.nuxeo.packages:nuxeo-opensearch1-embed-package::zip" />
+      <artifact:file key="com.docbyte.nuxeo.web.ui:nuxeo-web-ui-marketplace::zip" />
+      <artifact:file key="com.docbyte.nuxeo.web.ui:nuxeo-web-ui-marketplace-itests::zip" />
+      <artifact:file key="com.docbyte.nuxeo.packages:nuxeo-csv-package::zip" />
+      <artifact:file key="com.docbyte.nuxeo.packages:nuxeo-search-client-opensearch1-package::zip" />
+      <artifact:file key="com.docbyte.nuxeo.packages:nuxeo-opensearch1-embed-package::zip" />
     </copy>
   </target>
 
